@@ -122,6 +122,6 @@ The Open XML SDK for Office simplifies the task of manipulating Open XML package
 
 This project covers the following topics:
 
-* [Aspose.Words Vs OpenXml Words]()
-* [Aspose.Cells vs OpenXml Excel]()
-* [Aspose.Slides Vs OpenXml Presentation]()
+* [Aspose.Words Vs OpenXml Words](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Aspose.Words-Vs-OpenXml-Words)
+* [Aspose.Cells vs OpenXml Excel](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Aspose.Cells-vs-OpenXml-Excel)
+* [Aspose.Slides Vs OpenXml Presentation](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Aspose.Slides-Vs-OpenXml-Presentation)
