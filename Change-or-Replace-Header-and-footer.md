@@ -182,4 +182,4 @@ namespace Aspose_Word
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/1/Change.or.Replace.Header.and.footer.in.Word.Aspose.Words.zip)
