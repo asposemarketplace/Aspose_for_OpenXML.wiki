@@ -207,4 +207,4 @@ class Program
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/2/Adding.Slide.to.Presentation.Aspose.Slides.zip)
