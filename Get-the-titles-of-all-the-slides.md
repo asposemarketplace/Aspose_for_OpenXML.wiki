@@ -187,4 +187,4 @@ class Program
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/2/Get.the.titles.of.all.the.slides.Aspose.Slides.zip)
