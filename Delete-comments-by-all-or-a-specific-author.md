@@ -143,4 +143,4 @@ namespace Aspose_Word
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/1/Delete.comments.by.all.or.a.specific.author.Aspose.Words.zip)
