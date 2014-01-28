@@ -61,4 +61,4 @@ class Program
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/1/Change.text.in.a.table.Aspose.Words.zip)
