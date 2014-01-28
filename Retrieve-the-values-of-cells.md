@@ -139,4 +139,4 @@
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/3/Retrieve.the.values.of.cells.Aspose.Cells.zip)
