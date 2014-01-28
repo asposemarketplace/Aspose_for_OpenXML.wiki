@@ -165,4 +165,4 @@ class Program
 
 **Download**
 
-* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/2/Get.all.the.text.in.all.slides.Aspose.Slides.zip)
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/2/Get.all.the.text.in.a.slide.Aspose.Slides.zip)
