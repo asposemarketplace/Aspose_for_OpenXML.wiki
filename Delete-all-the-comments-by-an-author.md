@@ -95,4 +95,4 @@ class Program
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/2/Delete.all.the.comments.by.an.author.Aspose.Slides.zip)
