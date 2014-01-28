@@ -151,4 +151,4 @@ Document doc = new Document();
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/1/Insert.picture.in.Word.document.Aspose.Words.zip)
