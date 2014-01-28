@@ -52,4 +52,4 @@ Below is the code explaining this functionality by using **OpenAndAddTextToWordD
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/1/Open.and.add.text.to.Word.Document.Aspose.Words.zip)
