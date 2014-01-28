@@ -81,4 +81,4 @@ namespace Aspose_Word
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/1/Retrieve.comments.from.a.word.processing.document.Aspose.Words.zip)
