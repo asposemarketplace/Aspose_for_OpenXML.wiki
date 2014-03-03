@@ -133,6 +133,7 @@ Using these APIs, the .NET developers can create, open, manipulate and save imag
 The Open XML SDK for Office simplifies the task of manipulating Open XML packages and the underlying Open XML schema elements within a package. The classes in the Open XML SDK encapsulate many common tasks that developers perform on Open XML packages, so that you can perform complex operations with lines of code.
 
 This project covers the following topics:
+
 **Aspose.Words Vs OpenXML Word:**
 
 * [Missing Features in OpenXML SDK in comparison with Aspose.Words](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Missing-Features-in-OpenXML-SDK-in-comparison-with-Aspose.Words)
