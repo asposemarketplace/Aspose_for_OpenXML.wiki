@@ -1,5 +1,17 @@
 # Aspose for OpenXML
 
+## Why Aspose for OpenXML SDK? ##
+
+The developers looking for file format libraries may need to have a walk through the features provided by available libraries on the market. Mainly, two factors are considered while choosing an option:
+
+     * Features availability
+     * Amount of efforts required to use the library
+If you are a .NET developer looking forward to choose a file format library in order to process files, you may want to compare OpenXML SDK with Aspose. In this case, this project will help you to compare features and code in both libraries. Please visit project documentation for a comprehensive comparison.
+
+## What is OpenXML SDK? ##
+
+OpenXML SDK is a .NET SDK from Microsoft in order to process Microsoft Office 2007 and above file formats. These file formats are basically zipped packages and the Open XML SDK for Office simplifies the task of manipulating Open XML packages and the underlying Open XML schema elements within a package. The classes in the Open XML SDK encapsulate many common tasks that developers perform on Open XML packages, so that you can perform complex operations with lines of code.
+
 ## Requirements: ##
 
 Using the classes in the Open XML SDK 2.5 is simple. When you have installed the Open XML SDK 2.5, open your existing project or application in Visual Studio, or create a new project or application. Then, in your project or application, add references to the following components:
