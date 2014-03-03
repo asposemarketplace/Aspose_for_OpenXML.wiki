@@ -3,8 +3,11 @@
 To generate the thumbnail of any desired slide using Aspose.Slides for .NET:
 
 1) Create an instance of the *Presentation* class.
+
 2) Obtain the reference of any desired slide by using its ID or index.
+
 3) Get the thumbnail image of the referenced slide on a specified scale.
+
 4) Save the thumbnail image in any desired image format.
 
 ```
