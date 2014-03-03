@@ -121,7 +121,17 @@ Using these APIs, the .NET developers can create, open, manipulate and save imag
 The Open XML SDK for Office simplifies the task of manipulating Open XML packages and the underlying Open XML schema elements within a package. The classes in the Open XML SDK encapsulate many common tasks that developers perform on Open XML packages, so that you can perform complex operations with lines of code.
 
 This project covers the following topics:
+**Aspose.Words Vs OpenXML Word:**
 
-* [Aspose.Words Vs OpenXml Words](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Aspose.Words-Vs-OpenXml-Words)
-* [Aspose.Cells vs OpenXml Excel](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Aspose.Cells-vs-OpenXml-Excel)
-* [Aspose.Slides Vs OpenXml Presentation](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Aspose.Slides-Vs-OpenXml-Presentation)
+* [Missing Features in OpenXML SDK in comparison with Aspose.Words](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Missing-Features-in-OpenXML-SDK-in-comparison-with-Aspose.Words)
+* [Code comparison for features common in Aspose.Words and OpenXML Word.](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Aspose.Words-Vs-OpenXml-Words)
+
+**Aspose.Cells Vs OpenXML Excel:**
+
+* [Missing Features in OpenXML SDK in comparison with Aspose.Cells](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Missing-Features-in-OpenXML-SDK-in-comparison-with-Aspose.Cells)
+* [Code Comparison for features common in Aspose.Cells and OpenXML Excel.](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Aspose.Cells-vs-OpenXml-Excel)
+
+**Aspose.Slides Vs OpenXML PowerPoint:**
+
+* [Missing Features in OpenXML SDK in comparison with Aspose.Slides](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Missing-Features-in-OpenXML-SDK-in-comparison-with-Aspose.Slides)
+* [Code comparison for features common in Aspose.Slides and OpenXML PowerPoint.](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Aspose.Slides-Vs-OpenXml-Presentation)
