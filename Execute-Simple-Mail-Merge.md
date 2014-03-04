@@ -20,4 +20,4 @@ In order to prepare your template to perform a simple mail merge (without region
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/5/Execute.Simple.Mail.Merge.Aspose.Words.zip)
