@@ -33,4 +33,4 @@ Printing of the presentation to the specific printer requires the name of the pr
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/6/Print.Presentation.Aspose.Slides.zip)
