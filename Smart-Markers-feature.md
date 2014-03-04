@@ -112,7 +112,7 @@ the resulted output will be:
 
 **Download**
 
-* [Sample Code](https://bitbucket.org/asposemarketplace/aspose-for-openxml/downloads/Grouping%20Data%20OLE%20DB%20%28Aspose.Cells%29.zip)
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/4/Work.with.Rows.n.Columns.Aspose.Cells.zip)
 
 
 ## Using Anonymous Types or Custom Objects ##
@@ -148,7 +148,7 @@ Aspose.Cells also supports anonymous types or custom objects in smart markers. I
 
 **Download**
 
-* [Sample Code](https://bitbucket.org/asposemarketplace/aspose-for-openxml/downloads/Using%20Custom%20Objects%20%28Aspose.Cells%29.zip)
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/4/Using.Custom.Objects.Aspose.Cells.zip)
 
 ## Image Markers ##
 Aspose.Cells smart markers support image markers too. This section shows you how to insert pictures using smart markers.
@@ -200,7 +200,7 @@ sepecify Left and Top positions (in points).
 
 **Download**
 
-* [Sample Code](https://bitbucket.org/asposemarketplace/aspose-for-openxml/downloads/Image%20Markers%20%28Aspose.Cells%29.zip)
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/4/Image.Markers.Aspose.Cells.zip)
 
 ## Using Nested Objects ##
 Aspose.Cells supports nested objects in smart markers, the nested objects should be simple.**Individual** class need to be defined by user for below code.
@@ -243,4 +243,4 @@ Resulted Output
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/4/Using.Nested.Object.Aspose.Cells.zip)
