@@ -36,4 +36,4 @@ The following example shows how to convert a presentation into TIFF document wit
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/6/Converting.to.Tiff.as.defined.format.Aspose.Slides.zip)
