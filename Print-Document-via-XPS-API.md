@@ -37,4 +37,4 @@ try
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/5/Print.Document.via.XPS.API.Aspose.Words.zip)
