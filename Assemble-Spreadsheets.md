@@ -72,7 +72,7 @@ The process of adding worksheets to a designer spreadsheet is the same as that o
             fstream.Close();
 ```
 
-## Accessing Worksheets using Sheet Name ##
+## 3) Accessing Worksheets using Sheet Name ##
 
 Access or get any worksheet by specifying its name or index.
 
@@ -89,7 +89,7 @@ Access or get any worksheet by specifying its name or index.
             Worksheet worksheet = workbook.Worksheets["Sheet1"];
 ```
 
-## Removing Worksheets using Sheet Name ##
+## 4) Removing Worksheets using Sheet Name ##
 
 To remove worksheets from a file, call the Worksheets collection' RemoveAt method. Pass the sheet name to the RemoveAt method to remove a specific worksheet.
 
@@ -108,7 +108,7 @@ To remove worksheets from a file, call the Worksheets collection' RemoveAt metho
 ```
 
 
-## Removing Worksheets using Sheet Index ##
+## 5) Removing Worksheets using Sheet Index ##
 
 Removing worksheets by name works well when the name of the worksheet is known. If you don't know the worksheet's name, use an overloaded version of the RemoveAt method that takes the sheet index of the worksheet instead of its sheet name.
 
@@ -128,4 +128,4 @@ Removing worksheets by name works well when the name of the worksheet is known. 
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/4/Assemble.Worksheet.Aspose.Cells.zip)
