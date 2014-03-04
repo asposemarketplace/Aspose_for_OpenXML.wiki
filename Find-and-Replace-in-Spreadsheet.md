@@ -59,4 +59,4 @@ Clicking on Replace button following code is executed:
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/4/Find.and.replace.Aspose.Cells.zip)
