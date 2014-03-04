@@ -115,4 +115,4 @@ Aspose.Cells provides an enumeration, PrintOrderType that contains all pre-defin
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/4/Print.Spreadsheet.with.Options.Aspose.Cells.zip)
