@@ -19,4 +19,4 @@ The **Save** method exposed by **Presentation** class can be called by developer
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/6/Conversion.to.Tiff.Aspose.Slides.zip)
