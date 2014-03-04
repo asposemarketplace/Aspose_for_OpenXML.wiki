@@ -45,7 +45,7 @@ The following example shows how to copy an existing worksheet within a workbook.
 
 **Download**
 
-* [Sample Code](https://bitbucket.org/asposemarketplace/aspose-for-openxml/downloads/Copy%20Worksheet%20%28Aspose.Cells%29.zip)
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/4/Copy.Worksheet.Aspose.Cells.zip)
 
 ## Copy Worksheets between Workbooks ##
 
@@ -71,7 +71,7 @@ The following example shows how to copy a worksheet from one workbook to another
 
 **Download**
 
-* [Sample Code](https://bitbucket.org/asposemarketplace/aspose-for-openxml/downloads/Copy%20between%20Workbooks%20%28Aspose.Cells%29.zip)
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/4/Copy.between.Workbooks.Aspose.Cells.zip)
 
 The following example shows how to copy a worksheet from one workbook to another workbook.
 
@@ -122,7 +122,7 @@ The following example shows how to copy a worksheet from one workbook to another
 
 **Download**
 
-* [Sample Code](https://bitbucket.org/asposemarketplace/aspose-for-openxml/downloads/Copy%20Sheet%20between%20Workbook%20%28Aspose.Cells%29.zip)
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/4/Copy.Sheet.between.Workbook.Aspose.Cells.zip)
 
 ## Move Worksheets within Workbook ##
 Aspose.Cells provides a method, Aspose.Cells.Worksheet.MoveTo(), used to move a worksheet to another location in the spreadsheet. The method takes the target worksheet index as a parameter.
@@ -152,4 +152,4 @@ The following example shows how to move a worksheet to another location within t
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/4/Move.Worksheet.Aspose.Cells.zip)
