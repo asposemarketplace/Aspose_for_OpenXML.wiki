@@ -32,4 +32,4 @@ The steps above are then reversed to load the bytes back into a **Document** obj
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/5/Convert.to.byte.array.Aspose.Words.zip)
