@@ -32,4 +32,4 @@ Following are the steps to follow:
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/6/Find.and.Replace.Aspose.Slides.zip)
