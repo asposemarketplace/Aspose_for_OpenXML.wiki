@@ -26,4 +26,4 @@ This will save all pages in separate PNG files.
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/5/Save.doc.As.PNG.Aspose.Words.zip)
