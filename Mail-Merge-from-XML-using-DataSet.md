@@ -53,4 +53,4 @@ It’s really pretty simple. Using **Aspose.Words**, the mail merge operation wi
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/5/Mail.Merge.from.XML.using.DataSet.Aspose.Words.zip)
