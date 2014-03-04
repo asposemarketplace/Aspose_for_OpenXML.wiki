@@ -9,4 +9,4 @@ The type of file format known as **Rich Text Format** (or RTF for short), was de
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/5/Convert.to.RTF.Aspose.Words.zip)
