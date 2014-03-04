@@ -10,5 +10,5 @@ Below are the major features covered in it:
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/6/Rendering.and.Printing.Aspose.Slides.zip)
 
