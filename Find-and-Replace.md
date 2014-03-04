@@ -62,4 +62,4 @@ doc.Range.Replace(new Regex("[s|m]ad"), "bad");
 
 **Download** 
 
-* [Sample Code]
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/5/Find.and.Replace.Aspose.Words.zip)
