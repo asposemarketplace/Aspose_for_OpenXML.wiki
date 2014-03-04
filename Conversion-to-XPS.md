@@ -12,5 +12,5 @@ The **Save** method exposed by Presentation class can be used to convert the who
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/6/Converting.to.XPS.Aspose.Slides.zip)
 
