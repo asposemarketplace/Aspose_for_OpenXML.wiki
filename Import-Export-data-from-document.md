@@ -176,7 +176,7 @@ Developers can import data from a *DataTable* to their worksheets by calling the
 
 **Download**
  
-* [Sample Code](https://bitbucket.org/asposemarketplace/aspose-for-openxml/downloads/Import%20to%20Worksheet%20%28Aspose.Cells%29.zip)
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/4/Import.to.Worksheet.Aspose.Cells.zip)
 
 # Export data from document #
 
@@ -251,4 +251,4 @@ Below is the screenshots to show results:
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/4/Export.from.Worksheet.Aspose.Cells.zip)
