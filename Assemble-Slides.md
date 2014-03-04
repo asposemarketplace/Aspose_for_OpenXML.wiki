@@ -102,4 +102,4 @@ In the example given below, we have changed the position of a slide (lying at th
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/6/Assemble.Slides.Aspose.Slides.zip)
