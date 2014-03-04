@@ -29,4 +29,4 @@ The simplest way to join documents involves a single call the **Document.AppendD
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/5/Joining.Mutiple.documents.Aspose.Words.zip)
