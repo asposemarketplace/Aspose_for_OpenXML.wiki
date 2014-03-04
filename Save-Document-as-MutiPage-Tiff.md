@@ -51,4 +51,4 @@ There are many properties available in the ImageSaveOptions class which allows c
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/5/SaveAsMutiPage.Tiff.Aspose.Words.zip)
