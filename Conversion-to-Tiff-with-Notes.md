@@ -12,4 +12,4 @@ The **Save** method exposed by the **Presentation** Class can be used to convert
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/6/Tiff.conversion.with.note.Aspose.Slides.zip)
