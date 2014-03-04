@@ -111,4 +111,4 @@ You can use Aspose.Cells Formula Calculation Engine API i.e *worksheet.Calculate
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/4/Calculate.Formula.Dynamically.Aspose.Cells.zip)
