@@ -39,4 +39,4 @@ To generate the thumbnail of any desired slide using Aspose.Slides for .NET:
 
 **Download**
 
-* [Sample Code]()
+* [Sample Code](https://github.com/asposemarketplace/Aspose_for_OpenXML/releases/download/6/User.Defined.Thumbnail.Aspose.Slides.zip)
