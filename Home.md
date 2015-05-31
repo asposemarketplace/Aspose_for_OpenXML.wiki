@@ -139,6 +139,10 @@ This project covers the following topics:
 * [Missing Features in OpenXML SDK in comparison with Aspose.Words](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Missing-Features-in-OpenXML-SDK-in-comparison-with-Aspose.Words)
 * [Code comparison for features common in Aspose.Words and OpenXML Word.](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Aspose.Words-Vs-OpenXml-Words)
 
+**What's New**
+
+* [Aspose.Words Vs OpenXML Words v 1.1]()
+
 **Aspose.Cells Vs OpenXML Excel:**
 
 * [Missing Features in OpenXML SDK in comparison with Aspose.Cells](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Missing-Features-in-OpenXML-SDK-in-comparison-with-Aspose.Cells)
