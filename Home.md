@@ -141,7 +141,7 @@ This project covers the following topics:
 
 **What's New**
 
-* [Aspose.Words Vs OpenXML Words v 1.1]()
+* [Aspose.Words Vs OpenXML Words v 1.1](https://github.com/asposemarketplace/Aspose_for_OpenXML/wiki/Aspose.Words-Vs-OpenXML-Words-v-1.1)
 
 **Aspose.Cells Vs OpenXML Excel:**
 
